@@ -18,6 +18,8 @@ Integration of manual testing, automation, defect logs and usability study docum
 
 Organization of supporting evidence and final report formatting.
 
+Submited File:
+
 Group 10 Test Plan
-  
+
 Group 10 Project Report
