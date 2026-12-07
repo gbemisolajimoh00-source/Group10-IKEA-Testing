@@ -16,7 +16,7 @@ from conftest import CART_URL, accept_cookies, parse_price, read_csv, safe_click
 PDP_NAME = (By.CSS_SELECTOR, "h1 .pipcom-price-module__name-decorator")
 PDP_PRICE = (By.CSS_SELECTOR, ".pipcom-price-module__current-price")
 ADD_TO_CART = (By.XPATH, "//button[contains(normalize-space(.), 'Add to cart')]")
-ADDED_MESSAGE = (By.XPATH, "//*[contains(text(), 'was added to your shopping bag')]")
+ADDED_MESSAGE = (By.XPATH, "//*[contains(text(), 'Added to shopping cart') or contains(text(), 'was added to your shopping bag')]")
 CART_BADGE = (By.CSS_SELECTOR, ".hnf-navbar__shopping-cart-badge .hnf-badge__label")
 CART_ITEM_NAME = (By.CSS_SELECTOR, ".cart-ingka-price-module__name-decorator")
 CART_QTY_INPUT = (By.CSS_SELECTOR, "input.cart-ingka-quantity-stepper__input")
